@@ -12,3 +12,17 @@ data/videos/*
 .DS_Store
 Thumbs.db
 
+# Configuración local (no subir)
+config.env
+
+# Entornos virtuales
+venv/
+oak-venv/
+
+# Python
+__pycache__/
+*.pyc
+
+# SO
+.DS_Store
+Thumbs.db
